@@ -1,0 +1,15 @@
+3be93e1c5efe816509498ebfd5ad1330 *DESCRIPTION
+6897821e277f7eaea14955c3273f9aba *NAMESPACE
+f92db23881d27fa4f26d23bfadcd9d03 *R/ExpBites-package.R
+6724b609f9d1ee91c86526b67024aadb *R/Functions.R
+88d0f43bd818c57791b48b8ba45b279f *R/globals.R
+68b9ab644be3fbb1f3eeee92ae964653 *README.md
+1d031e7eb6d886f984d3034d0f0638b3 *build/partial.rdb
+11c6a74ddb404a070b384fe21efb01fe *inst/REFERENCES.bib
+0636ab85e54b999243f67dad3f09cdd7 *man/ExpBites-package.Rd
+b3080ed1f63c5778c584516749730af4 *man/calculate_Exp.Rd
+d730a6e7b06ec53829a7fe5487988895 *man/gen_df_human.Rd
+05986f44ddbade296eac413233219394 *man/gen_df_mosquito.Rd
+3c989a3d217df294c587fe6d102137a6 *man/plot_behaviors.Rd
+fa73ab900749273cca16459774fe3e02 *man/plot_exposure.Rd
+513be7a139c0f772d87d8c373f00a249 *man/summarise_exposure.Rd
